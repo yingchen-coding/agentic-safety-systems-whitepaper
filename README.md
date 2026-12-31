@@ -103,7 +103,7 @@ agentic-safety-systems-whitepaper/
 │   └── COVER_LETTER.md        # Job application template
 ├── figures/                   # Diagrams and visualizations
 ├── index.html                 # GitHub Pages landing page
-├── LICENSE                    # CC BY-NC 4.0
+├── LICENSE                    # MITNC-1.0
 └── README.md
 ```
 
@@ -147,4 +147,4 @@ agentic-safety-systems-whitepaper/
 
 ## License
 
-CC BY-NC 4.0 (Non-commercial)
+MIT + NO CLAUDE License (MITNC-1.0) — see [LICENSE](LICENSE).
